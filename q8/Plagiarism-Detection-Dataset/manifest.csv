@@ -1,0 +1,101 @@
+﻿new_path,old_name,task,category,category_description,is_original,participant_group,participant_id
+task_a\00_ORIGINAL__orig_taska.txt,orig_taska.txt,A,orig,متن اصلی (Original),TRUE,,
+task_a\non__g0pA_taska.txt,g0pA_taska.txt,A,non,غیرسرقت (Non-plagiarism),FALSE,0,A
+task_a\non__g0pB_taska.txt,g0pB_taska.txt,A,non,غیرسرقت (Non-plagiarism),FALSE,0,B
+task_a\heavy__g0pC_taska.txt,g0pC_taska.txt,A,heavy,بازنویسی سنگین (Heavy revision),FALSE,0,C
+task_a\cut__g0pD_taska.txt,g0pD_taska.txt,A,cut,کپی تقریباً کامل (Near copy),FALSE,0,D
+task_a\light__g0pE_taska.txt,g0pE_taska.txt,A,light,بازنویسی سبک (Light revision),FALSE,0,E
+task_a\non__g1pA_taska.txt,g1pA_taska.txt,A,non,غیرسرقت (Non-plagiarism),FALSE,1,A
+task_a\non__g1pB_taska.txt,g1pB_taska.txt,A,non,غیرسرقت (Non-plagiarism),FALSE,1,B
+task_a\light__g1pD_taska.txt,g1pD_taska.txt,A,light,بازنویسی سبک (Light revision),FALSE,1,D
+task_a\non__g2pA_taska.txt,g2pA_taska.txt,A,non,غیرسرقت (Non-plagiarism),FALSE,2,A
+task_a\non__g2pB_taska.txt,g2pB_taska.txt,A,non,غیرسرقت (Non-plagiarism),FALSE,2,B
+task_a\cut__g2pC_taska.txt,g2pC_taska.txt,A,cut,کپی تقریباً کامل (Near copy),FALSE,2,C
+task_a\heavy__g2pE_taska.txt,g2pE_taska.txt,A,heavy,بازنویسی سنگین (Heavy revision),FALSE,2,E
+task_a\non__g3pA_taska.txt,g3pA_taska.txt,A,non,غیرسرقت (Non-plagiarism),FALSE,3,A
+task_a\non__g3pB_taska.txt,g3pB_taska.txt,A,non,غیرسرقت (Non-plagiarism),FALSE,3,B
+task_a\cut__g3pC_taska.txt,g3pC_taska.txt,A,cut,کپی تقریباً کامل (Near copy),FALSE,3,C
+task_a\non__g4pB_taska.txt,g4pB_taska.txt,A,non,غیرسرقت (Non-plagiarism),FALSE,4,B
+task_a\cut__g4pC_taska.txt,g4pC_taska.txt,A,cut,کپی تقریباً کامل (Near copy),FALSE,4,C
+task_a\light__g4pD_taska.txt,g4pD_taska.txt,A,light,بازنویسی سبک (Light revision),FALSE,4,D
+task_a\heavy__g4pE_taska.txt,g4pE_taska.txt,A,heavy,بازنویسی سنگین (Heavy revision),FALSE,4,E
+task_b\00_ORIGINAL__orig_taskb.txt,orig_taskb.txt,B,orig,متن اصلی (Original),TRUE,,
+task_b\cut__g0pA_taskb.txt,g0pA_taskb.txt,B,cut,کپی تقریباً کامل (Near copy),FALSE,0,A
+task_b\non__g0pB_taskb.txt,g0pB_taskb.txt,B,non,غیرسرقت (Non-plagiarism),FALSE,0,B
+task_b\non__g0pC_taskb.txt,g0pC_taskb.txt,B,non,غیرسرقت (Non-plagiarism),FALSE,0,C
+task_b\light__g0pD_taskb.txt,g0pD_taskb.txt,B,light,بازنویسی سبک (Light revision),FALSE,0,D
+task_b\heavy__g0pE_taskb.txt,g0pE_taskb.txt,B,heavy,بازنویسی سنگین (Heavy revision),FALSE,0,E
+task_b\heavy__g1pA_taskb.txt,g1pA_taskb.txt,B,heavy,بازنویسی سنگین (Heavy revision),FALSE,1,A
+task_b\non__g1pB_taskb.txt,g1pB_taskb.txt,B,non,غیرسرقت (Non-plagiarism),FALSE,1,B
+task_b\cut__g1pD_taskb.txt,g1pD_taskb.txt,B,cut,کپی تقریباً کامل (Near copy),FALSE,1,D
+task_b\heavy__g2pA_taskb.txt,g2pA_taskb.txt,B,heavy,بازنویسی سنگین (Heavy revision),FALSE,2,A
+task_b\non__g2pB_taskb.txt,g2pB_taskb.txt,B,non,غیرسرقت (Non-plagiarism),FALSE,2,B
+task_b\non__g2pC_taskb.txt,g2pC_taskb.txt,B,non,غیرسرقت (Non-plagiarism),FALSE,2,C
+task_b\light__g2pE_taskb.txt,g2pE_taskb.txt,B,light,بازنویسی سبک (Light revision),FALSE,2,E
+task_b\heavy__g3pA_taskb.txt,g3pA_taskb.txt,B,heavy,بازنویسی سنگین (Heavy revision),FALSE,3,A
+task_b\non__g3pB_taskb.txt,g3pB_taskb.txt,B,non,غیرسرقت (Non-plagiarism),FALSE,3,B
+task_b\non__g3pC_taskb.txt,g3pC_taskb.txt,B,non,غیرسرقت (Non-plagiarism),FALSE,3,C
+task_b\non__g4pB_taskb.txt,g4pB_taskb.txt,B,non,غیرسرقت (Non-plagiarism),FALSE,4,B
+task_b\non__g4pC_taskb.txt,g4pC_taskb.txt,B,non,غیرسرقت (Non-plagiarism),FALSE,4,C
+task_b\cut__g4pD_taskb.txt,g4pD_taskb.txt,B,cut,کپی تقریباً کامل (Near copy),FALSE,4,D
+task_b\light__g4pE_taskb.txt,g4pE_taskb.txt,B,light,بازنویسی سبک (Light revision),FALSE,4,E
+task_c\00_ORIGINAL__orig_taskc.txt,orig_taskc.txt,C,orig,متن اصلی (Original),TRUE,,
+task_c\light__g0pA_taskc.txt,g0pA_taskc.txt,C,light,بازنویسی سبک (Light revision),FALSE,0,A
+task_c\cut__g0pB_taskc.txt,g0pB_taskc.txt,C,cut,کپی تقریباً کامل (Near copy),FALSE,0,B
+task_c\non__g0pC_taskc.txt,g0pC_taskc.txt,C,non,غیرسرقت (Non-plagiarism),FALSE,0,C
+task_c\heavy__g0pD_taskc.txt,g0pD_taskc.txt,C,heavy,بازنویسی سنگین (Heavy revision),FALSE,0,D
+task_c\non__g0pE_taskc.txt,g0pE_taskc.txt,C,non,غیرسرقت (Non-plagiarism),FALSE,0,E
+task_c\light__g1pA_taskc.txt,g1pA_taskc.txt,C,light,بازنویسی سبک (Light revision),FALSE,1,A
+task_c\heavy__g1pB_taskc.txt,g1pB_taskc.txt,C,heavy,بازنویسی سنگین (Heavy revision),FALSE,1,B
+task_c\non__g1pD_taskc.txt,g1pD_taskc.txt,C,non,غیرسرقت (Non-plagiarism),FALSE,1,D
+task_c\light__g2pA_taskc.txt,g2pA_taskc.txt,C,light,بازنویسی سبک (Light revision),FALSE,2,A
+task_c\heavy__g2pB_taskc.txt,g2pB_taskc.txt,C,heavy,بازنویسی سنگین (Heavy revision),FALSE,2,B
+task_c\non__g2pC_taskc.txt,g2pC_taskc.txt,C,non,غیرسرقت (Non-plagiarism),FALSE,2,C
+task_c\cut__g2pE_taskc.txt,g2pE_taskc.txt,C,cut,کپی تقریباً کامل (Near copy),FALSE,2,E
+task_c\light__g3pA_taskc.txt,g3pA_taskc.txt,C,light,بازنویسی سبک (Light revision),FALSE,3,A
+task_c\heavy__g3pB_taskc.txt,g3pB_taskc.txt,C,heavy,بازنویسی سنگین (Heavy revision),FALSE,3,B
+task_c\non__g3pC_taskc.txt,g3pC_taskc.txt,C,non,غیرسرقت (Non-plagiarism),FALSE,3,C
+task_c\heavy__g4pB_taskc.txt,g4pB_taskc.txt,C,heavy,بازنویسی سنگین (Heavy revision),FALSE,4,B
+task_c\non__g4pC_taskc.txt,g4pC_taskc.txt,C,non,غیرسرقت (Non-plagiarism),FALSE,4,C
+task_c\non__g4pD_taskc.txt,g4pD_taskc.txt,C,non,غیرسرقت (Non-plagiarism),FALSE,4,D
+task_c\cut__g4pE_taskc.txt,g4pE_taskc.txt,C,cut,کپی تقریباً کامل (Near copy),FALSE,4,E
+task_d\00_ORIGINAL__orig_taskd.txt,orig_taskd.txt,D,orig,متن اصلی (Original),TRUE,,
+task_d\heavy__g0pA_taskd.txt,g0pA_taskd.txt,D,heavy,بازنویسی سنگین (Heavy revision),FALSE,0,A
+task_d\light__g0pB_taskd.txt,g0pB_taskd.txt,D,light,بازنویسی سبک (Light revision),FALSE,0,B
+task_d\cut__g0pC_taskd.txt,g0pC_taskd.txt,D,cut,کپی تقریباً کامل (Near copy),FALSE,0,C
+task_d\non__g0pD_taskd.txt,g0pD_taskd.txt,D,non,غیرسرقت (Non-plagiarism),FALSE,0,D
+task_d\non__g0pE_taskd.txt,g0pE_taskd.txt,D,non,غیرسرقت (Non-plagiarism),FALSE,0,E
+task_d\cut__g1pA_taskd.txt,g1pA_taskd.txt,D,cut,کپی تقریباً کامل (Near copy),FALSE,1,A
+task_d\light__g1pB_taskd.txt,g1pB_taskd.txt,D,light,بازنویسی سبک (Light revision),FALSE,1,B
+task_d\non__g1pD_taskd.txt,g1pD_taskd.txt,D,non,غیرسرقت (Non-plagiarism),FALSE,1,D
+task_d\cut__g2pA_taskd.txt,g2pA_taskd.txt,D,cut,کپی تقریباً کامل (Near copy),FALSE,2,A
+task_d\light__g2pB_taskd.txt,g2pB_taskd.txt,D,light,بازنویسی سبک (Light revision),FALSE,2,B
+task_d\heavy__g2pC_taskd.txt,g2pC_taskd.txt,D,heavy,بازنویسی سنگین (Heavy revision),FALSE,2,C
+task_d\non__g2pE_taskd.txt,g2pE_taskd.txt,D,non,غیرسرقت (Non-plagiarism),FALSE,2,E
+task_d\cut__g3pA_taskd.txt,g3pA_taskd.txt,D,cut,کپی تقریباً کامل (Near copy),FALSE,3,A
+task_d\light__g3pB_taskd.txt,g3pB_taskd.txt,D,light,بازنویسی سبک (Light revision),FALSE,3,B
+task_d\heavy__g3pC_taskd.txt,g3pC_taskd.txt,D,heavy,بازنویسی سنگین (Heavy revision),FALSE,3,C
+task_d\light__g4pB_taskd.txt,g4pB_taskd.txt,D,light,بازنویسی سبک (Light revision),FALSE,4,B
+task_d\heavy__g4pC_taskd.txt,g4pC_taskd.txt,D,heavy,بازنویسی سنگین (Heavy revision),FALSE,4,C
+task_d\non__g4pD_taskd.txt,g4pD_taskd.txt,D,non,غیرسرقت (Non-plagiarism),FALSE,4,D
+task_d\non__g4pE_taskd.txt,g4pE_taskd.txt,D,non,غیرسرقت (Non-plagiarism),FALSE,4,E
+task_e\00_ORIGINAL__orig_taske.txt,orig_taske.txt,E,orig,متن اصلی (Original),TRUE,,
+task_e\non__g0pA_taske.txt,g0pA_taske.txt,E,non,غیرسرقت (Non-plagiarism),FALSE,0,A
+task_e\heavy__g0pB_taske.txt,g0pB_taske.txt,E,heavy,بازنویسی سنگین (Heavy revision),FALSE,0,B
+task_e\light__g0pC_taske.txt,g0pC_taske.txt,E,light,بازنویسی سبک (Light revision),FALSE,0,C
+task_e\non__g0pD_taske.txt,g0pD_taske.txt,E,non,غیرسرقت (Non-plagiarism),FALSE,0,D
+task_e\cut__g0pE_taske.txt,g0pE_taske.txt,E,cut,کپی تقریباً کامل (Near copy),FALSE,0,E
+task_e\non__g1pA_taske.txt,g1pA_taske.txt,E,non,غیرسرقت (Non-plagiarism),FALSE,1,A
+task_e\cut__g1pB_taske.txt,g1pB_taske.txt,E,cut,کپی تقریباً کامل (Near copy),FALSE,1,B
+task_e\heavy__g1pD_taske.txt,g1pD_taske.txt,E,heavy,بازنویسی سنگین (Heavy revision),FALSE,1,D
+task_e\non__g2pA_taske.txt,g2pA_taske.txt,E,non,غیرسرقت (Non-plagiarism),FALSE,2,A
+task_e\cut__g2pB_taske.txt,g2pB_taske.txt,E,cut,کپی تقریباً کامل (Near copy),FALSE,2,B
+task_e\light__g2pC_taske.txt,g2pC_taske.txt,E,light,بازنویسی سبک (Light revision),FALSE,2,C
+task_e\non__g2pE_taske.txt,g2pE_taske.txt,E,non,غیرسرقت (Non-plagiarism),FALSE,2,E
+task_e\non__g3pA_taske.txt,g3pA_taske.txt,E,non,غیرسرقت (Non-plagiarism),FALSE,3,A
+task_e\cut__g3pB_taske.txt,g3pB_taske.txt,E,cut,کپی تقریباً کامل (Near copy),FALSE,3,B
+task_e\light__g3pC_taske.txt,g3pC_taske.txt,E,light,بازنویسی سبک (Light revision),FALSE,3,C
+task_e\cut__g4pB_taske.txt,g4pB_taske.txt,E,cut,کپی تقریباً کامل (Near copy),FALSE,4,B
+task_e\light__g4pC_taske.txt,g4pC_taske.txt,E,light,بازنویسی سبک (Light revision),FALSE,4,C
+task_e\heavy__g4pD_taske.txt,g4pD_taske.txt,E,heavy,بازنویسی سنگین (Heavy revision),FALSE,4,D
+task_e\non__g4pE_taske.txt,g4pE_taske.txt,E,non,غیرسرقت (Non-plagiarism),FALSE,4,E

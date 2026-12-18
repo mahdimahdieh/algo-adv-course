@@ -1,0 +1,96 @@
+file,task,actual,containment,jaccard,lcs,result
+non__g0pA_taska.txt,A,non,0.0144,0.0059,0.1364,Not Suspicious
+non__g0pB_taska.txt,A,non,0.0163,0.0073,0.1429,Not Suspicious
+heavy__g0pC_taska.txt,A,heavy,0.129,0.0514,0.2695,Suspicious
+cut__g0pD_taska.txt,A,cut,0.7598,0.3908,0.4838,Suspicious
+light__g0pE_taska.txt,A,light,0.9825,0.9032,0.9286,Suspicious
+non__g1pA_taska.txt,A,non,0.0151,0.006,0.1266,Not Suspicious
+non__g1pB_taska.txt,A,non,0.0129,0.0044,0.1169,Not Suspicious
+light__g1pD_taska.txt,A,light,0.2083,0.0945,0.3799,Suspicious
+non__g2pA_taska.txt,A,non,0.0036,0.0017,0.1396,Not Suspicious
+non__g2pB_taska.txt,A,non,0.0,0.0,0.1364,Not Suspicious
+cut__g2pC_taska.txt,A,cut,0.6368,0.3386,0.4481,Suspicious
+heavy__g2pE_taska.txt,A,heavy,0.4474,0.3097,0.5677,Suspicious
+non__g3pA_taska.txt,A,non,0.026,0.0102,0.1429,Not Suspicious
+non__g3pB_taska.txt,A,non,0.0248,0.01,0.1169,Not Suspicious
+cut__g3pC_taska.txt,A,cut,0.9449,0.3846,0.4188,Suspicious
+non__g4pB_taska.txt,A,non,0.0256,0.0101,0.1201,Not Suspicious
+cut__g4pC_taska.txt,A,cut,0.9755,0.8942,0.8019,Suspicious
+light__g4pD_taska.txt,A,light,0.2143,0.0915,0.3214,Suspicious
+heavy__g4pE_taska.txt,A,heavy,0.0305,0.0121,0.1623,Not Suspicious
+cut__g0pA_taskb.txt,B,cut,0.9662,0.3788,0.3252,Suspicious
+non__g0pB_taskb.txt,B,non,0.0482,0.0149,0.1364,Not Suspicious
+non__g0pC_taskb.txt,B,non,0.0053,0.0014,0.0972,Not Suspicious
+light__g0pD_taskb.txt,B,light,0.5897,0.0832,0.1159,Suspicious
+heavy__g0pE_taskb.txt,B,heavy,0.6477,0.1033,0.1327,Suspicious
+heavy__g1pA_taskb.txt,B,heavy,0.0837,0.024,0.1421,Not Suspicious
+non__g1pB_taskb.txt,B,non,0.0209,0.0056,0.1084,Not Suspicious
+cut__g1pD_taskb.txt,B,cut,0.3018,0.1164,0.2093,Suspicious
+heavy__g2pA_taskb.txt,B,heavy,0.2024,0.0706,0.2224,Suspicious
+non__g2pB_taskb.txt,B,non,0.0235,0.0069,0.1047,Not Suspicious
+non__g2pC_taskb.txt,B,non,0.0462,0.0117,0.1215,Not Suspicious
+light__g2pE_taskb.txt,B,light,0.5283,0.1409,0.2374,Suspicious
+heavy__g3pA_taskb.txt,B,heavy,0.2087,0.0629,0.2,Suspicious
+non__g3pB_taskb.txt,B,non,0.0134,0.0049,0.1346,Not Suspicious
+non__g3pC_taskb.txt,B,non,0.0289,0.0073,0.0953,Not Suspicious
+non__g4pB_taskb.txt,B,non,0.0,0.0,0.0972,Not Suspicious
+non__g4pC_taskb.txt,B,non,0.0171,0.0043,0.1009,Not Suspicious
+cut__g4pD_taskb.txt,B,cut,0.0128,0.004,0.1159,Not Suspicious
+light__g4pE_taskb.txt,B,light,0.8756,0.3467,0.3813,Suspicious
+light__g0pA_taskc.txt,C,light,0.6175,0.4241,0.7975,Suspicious
+cut__g0pB_taskc.txt,C,cut,0.6575,0.5766,0.6217,Suspicious
+non__g0pC_taskc.txt,C,non,0.0317,0.0144,0.1777,Not Suspicious
+heavy__g0pD_taskc.txt,C,heavy,0.4294,0.2212,0.3306,Suspicious
+non__g0pE_taskc.txt,C,non,0.027,0.0066,0.1033,Not Suspicious
+light__g1pA_taskc.txt,C,light,0.2098,0.1089,0.3719,Suspicious
+heavy__g1pB_taskc.txt,C,heavy,0.2437,0.1404,0.5164,Suspicious
+non__g1pD_taskc.txt,C,non,0.0263,0.0087,0.1281,Not Suspicious
+light__g2pA_taskc.txt,C,light,0.5826,0.4222,0.82,Suspicious
+heavy__g2pB_taskc.txt,C,heavy,0.1026,0.049,0.2934,Suspicious
+non__g2pC_taskc.txt,C,non,0.0433,0.0208,0.2231,Not Suspicious
+cut__g2pE_taskc.txt,C,cut,0.0,0.0,0.0909,Not Suspicious
+light__g3pA_taskc.txt,C,light,0.3645,0.2677,0.5586,Suspicious
+heavy__g3pB_taskc.txt,C,heavy,0.1401,0.0706,0.2645,Suspicious
+non__g3pC_taskc.txt,C,non,0.0286,0.009,0.1157,Not Suspicious
+heavy__g4pB_taskc.txt,C,heavy,0.4498,0.2701,0.5826,Suspicious
+non__g4pC_taskc.txt,C,non,0.0331,0.0114,0.1198,Not Suspicious
+non__g4pD_taskc.txt,C,non,0.025,0.0128,0.1774,Not Suspicious
+cut__g4pE_taskc.txt,C,cut,0.3073,0.1612,0.2479,Suspicious
+heavy__g0pA_taskd.txt,D,heavy,0.1543,0.0653,0.1993,Suspicious
+light__g0pB_taskd.txt,D,light,0.4375,0.2264,0.3529,Suspicious
+cut__g0pC_taskd.txt,D,cut,0.8776,0.4257,0.4412,Suspicious
+non__g0pD_taskd.txt,D,non,0.0,0.0,0.0359,Not Suspicious
+non__g0pE_taskd.txt,D,non,0.0286,0.0057,0.085,Not Suspicious
+cut__g1pA_taskd.txt,D,cut,0.3404,0.1818,0.3954,Suspicious
+light__g1pB_taskd.txt,D,light,0.2216,0.0924,0.2876,Suspicious
+non__g1pD_taskd.txt,D,non,0.0857,0.0291,0.134,Not Suspicious
+cut__g2pA_taskd.txt,D,cut,0.3574,0.2203,0.45,Suspicious
+light__g2pB_taskd.txt,D,light,0.8,0.5766,0.7745,Suspicious
+heavy__g2pC_taskd.txt,D,heavy,0.3188,0.1549,0.3105,Suspicious
+non__g2pE_taskd.txt,D,non,0.019,0.0068,0.1176,Not Suspicious
+cut__g3pA_taskd.txt,D,cut,0.9786,0.945,0.9869,Suspicious
+light__g3pB_taskd.txt,D,light,0.2578,0.0868,0.219,Suspicious
+heavy__g3pC_taskd.txt,D,heavy,0.375,0.1114,0.2516,Suspicious
+light__g4pB_taskd.txt,D,light,0.5343,0.2868,0.5817,Suspicious
+heavy__g4pC_taskd.txt,D,heavy,0.9176,0.798,0.8725,Suspicious
+non__g4pD_taskd.txt,D,non,0.014,0.006,0.1667,Not Suspicious
+non__g4pE_taskd.txt,D,non,0.0,0.0,0.1078,Not Suspicious
+non__g0pA_taske.txt,E,non,0.0308,0.0087,0.095,Not Suspicious
+heavy__g0pB_taske.txt,E,heavy,0.3407,0.1183,0.2733,Suspicious
+light__g0pC_taske.txt,E,light,0.6824,0.184,0.2616,Suspicious
+non__g0pD_taske.txt,E,non,0.0,0.0,0.0504,Not Suspicious
+cut__g0pE_taske.txt,E,cut,0.9894,0.1849,0.186,Suspicious
+non__g1pA_taske.txt,E,non,0.0372,0.0102,0.093,Not Suspicious
+cut__g1pB_taske.txt,E,cut,0.4804,0.2224,0.3643,Suspicious
+heavy__g1pD_taske.txt,E,heavy,0.0896,0.0263,0.1357,Not Suspicious
+non__g2pA_taske.txt,E,non,0.0333,0.0099,0.0969,Not Suspicious
+cut__g2pB_taske.txt,E,cut,0.9625,0.502,0.5329,Suspicious
+light__g2pC_taske.txt,E,light,0.1463,0.0443,0.1415,Suspicious
+non__g2pE_taske.txt,E,non,0.0457,0.012,0.093,Not Suspicious
+non__g3pA_taske.txt,E,non,0.0163,0.0054,0.1105,Not Suspicious
+cut__g3pB_taske.txt,E,cut,0.9242,0.2383,0.2403,Suspicious
+light__g3pC_taske.txt,E,light,0.5204,0.0929,0.1647,Suspicious
+cut__g4pB_taske.txt,E,cut,0.9006,0.5589,0.6163,Suspicious
+light__g4pC_taske.txt,E,light,0.7952,0.358,0.4496,Suspicious
+heavy__g4pD_taske.txt,E,heavy,0.405,0.1517,0.3081,Suspicious
+non__g4pE_taske.txt,E,non,0.0844,0.0278,0.1143,Not Suspicious
